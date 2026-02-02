@@ -1,0 +1,2 @@
+src/components/KnowledgePanel.tsx(1,38): error TS6133: 'useRef' is declared but its value is never read.
+src/components/KnowledgePanel.tsx(4,18): error TS6133: 'AnimatePresence' is declared but its value is never read.
